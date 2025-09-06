@@ -1,0 +1,131 @@
+/* Letter Styles */
+.letter {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 700px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: linear-gradient(145deg, #fff9e6, #f5f5dc);
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+  transition: all 0.5s ease;
+  will-change: transform, opacity;
+}
+
+.letter-content {
+  padding: 3rem;
+}
+
+.letter-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.letter-header h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+  color: #8b4513;
+  margin-bottom: 1rem;
+}
+
+.heart-divider {
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+
+.letter-body {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4a4a4a;
+  margin-bottom: 2rem;
+}
+
+.letter-body p {
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+.letter-signature {
+  text-align: right;
+  margin-top: 2rem;
+  font-style: italic;
+}
+
+.signature {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.5rem;
+  color: #8b4513;
+  margin-top: 0.5rem;
+}
+
+.continue-btn {
+  display: block;
+  margin: 2rem auto 0;
+  background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+  will-change: transform;
+}
+
+.continue-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.5);
+}
+
+.continue-btn:active {
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .letter {
+    width: 95%;
+  }
+
+  .letter-content {
+    padding: 2rem;
+  }
+
+  .letter-header h1 {
+    font-size: 2rem;
+  }
+
+  .letter-body {
+    font-size: 1rem;
+  }
+
+  .continue-btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .letter-content {
+    padding: 1.5rem;
+  }
+
+  .letter-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .heart-divider {
+    font-size: 1.5rem;
+  }
+
+  .signature {
+    font-size: 1.2rem;
+  }
+}
